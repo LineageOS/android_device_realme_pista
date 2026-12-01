@@ -24,6 +24,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcf6c848_a88559be",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1487,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T12:53:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7d27632c_457c5b74",
+      "range": {
+        "startLine": 1485,
+        "startChar": 0,
+        "endLine": 1487,
+        "endChar": 32
+      },
+      "revId": "826fb24ff227c43bc6ea78746b52577e5b382efc",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "44b656dc_6fe66f1a",
@@ -37,6 +61,30 @@
       "writtenOn": "2026-12-01T10:25:49Z",
       "side": 1,
       "message": "Same for this one.",
+      "range": {
+        "startLine": 1492,
+        "startChar": 0,
+        "endLine": 1492,
+        "endChar": 32
+      },
+      "revId": "826fb24ff227c43bc6ea78746b52577e5b382efc",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "185acc8c_71b60030",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1492,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T12:53:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "44b656dc_6fe66f1a",
       "range": {
         "startLine": 1492,
         "startChar": 0,
